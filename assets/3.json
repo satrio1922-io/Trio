@@ -1,0 +1,68 @@
+{
+  "name": "Solana Cows #3",
+  "symbol": "SC",
+  "description": "My Solana Cows",
+  "seller_fee_basis_points": 100,
+  "image": "3.png",
+  "external_url": "https://www.alchemy.com",
+  "edition": 3,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Purple"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Brown Light"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Curious"
+    },
+    {
+      "trait_type": "Mouth",
+      "value": "Mantos"
+    },
+    {
+      "trait_type": "Nose",
+      "value": "Pesek"
+    },
+    {
+      "trait_type": "Horn",
+      "value": "Tes"
+    },
+    {
+      "trait_type": "Sword",
+      "value": "Triangle"
+    },
+    {
+      "trait_type": "Cloth",
+      "value": "Batic"
+    },
+    {
+      "trait_type": "Glasses",
+      "value": "Cro"
+    },
+    {
+      "trait_type": "Hat",
+      "value": "Cast"
+    },
+    {
+      "trait_type": "Necklace",
+      "value": "Gast"
+    },
+    {
+      "trait_type": "Earring",
+      "value": "Jau"
+    }
+  ],
+  "properties": {
+    "files": [
+      {
+        "uri": "3.png",
+        "type": "image/png"
+      }
+    ],
+    "category": "image"
+  }
+}
